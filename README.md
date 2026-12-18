@@ -104,10 +104,6 @@ pytest -q
 ```
 The suite (80 tests) covers CSV/Excel upload, missing values, duplicates, statistics, group-by, cleaning, charts, tool selection, invalid input, error handling, fake-Gemini fallback paths, PDF/CSV/Excel export and a full UI smoke test. It needs no API key or internet.
 
-## Screenshots
-Add images to `assets/` and link them here:
-`![Dashboard](assets/dashboard.png)` · `![Chat](assets/chat.png)`
-
 ## Limitations
 - Live Gemini calls need your own key; model names change over time (configurable).
 - Single-user, in-memory sessions; datasets are not stored on disk. Large files (>50 MB by default) are rejected.
