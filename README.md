@@ -115,4 +115,4 @@ The suite (80 tests) covers CSV/Excel upload, missing values, duplicates, statis
 Multi-sheet Excel selection · forecasting (scikit-learn) · SQL/database sources · multi-user auth · saving analysis sessions · Gemini function-calling mode.
 
 ## License
-MIT - see `LICENSE`.
+MIT 
