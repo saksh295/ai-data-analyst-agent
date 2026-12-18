@@ -1,0 +1,39 @@
+# Secrets
+.env
+*.key
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache / build
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs and temp files
+logs/
+*.log
+*.tmp
+.streamlit/secrets.toml
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated or user data (keep the small shipped sample)
+sample_data/*
+!sample_data/README.md
+!sample_data/generate_sample_data.py
+!sample_data/sales_sample.csv
+*.xlsx
+*.xls
+!tests/**/*.xlsx
